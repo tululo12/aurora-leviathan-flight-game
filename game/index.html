@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AURORA LEVIATHAN — Skywhale Rider</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #04121f; height: 100%; overflow: hidden; }
+  #stage { display: flex; align-items: center; justify-content: center; height: 100vh; background: radial-gradient(120% 120% at 50% 0%, #0b3b4d 0%, #04121f 72%); }
+  canvas { width: min(100vw, calc(100vh * 16 / 9)); height: auto; display: block; box-shadow: 0 24px 80px rgba(0,0,0,.7); }
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="game" width="1280" height="720"></canvas></div>
+<script src="src/game.js"></script>
+</body>
+</html>
